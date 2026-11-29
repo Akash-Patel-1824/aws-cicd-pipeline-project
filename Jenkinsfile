@@ -11,7 +11,7 @@ pipeline {
         stage('Build') {
             steps {
                 sh 'test -f index.html'
-                echo 'Build successful: index.html found'
+                sh 'python3 pipeline.py'
             }
         }
 
